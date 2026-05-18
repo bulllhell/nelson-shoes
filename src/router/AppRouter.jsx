@@ -1,0 +1,39 @@
+import { Routes, Route } from 'react-router-dom'
+import PageWrapper from '../components/layout/PageWrapper'
+import Home from '../pages/Home'
+import {
+  Collections,
+  ProductDetail,
+  Atelier,
+  Bespoke,
+  Archive,
+  Editorial,
+  Checkout,
+  OrderConfirmation,
+  TrackOrder,
+  ClientPortal,
+  Login,
+  NotFound,
+} from '../pages/Placeholders'
+
+export default function AppRouter() {
+  return (
+    <PageWrapper>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/collections" element={<Collections />} />
+        <Route path="/collections/:slug" element={<ProductDetail />} />
+        <Route path="/atelier" element={<Atelier />} />
+        <Route path="/bespoke" element={<Bespoke />} />
+        <Route path="/archive" element={<Archive />} />
+        <Route path="/editorial" element={<Editorial />} />
+        <Route path="/checkout" element={<Checkout />} />
+        <Route path="/order-confirmation" element={<OrderConfirmation />} />
+        <Route path="/track-order" element={<TrackOrder />} />
+        <Route path="/portal" element={<ClientPortal />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </PageWrapper>
+  )
+}
