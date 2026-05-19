@@ -1,17 +1,17 @@
 import { Routes, Route } from 'react-router-dom'
 import PageWrapper from '../components/layout/PageWrapper'
 import Home from '../pages/Home'
+import Collections from '../pages/Collections'
+import ProductDetail from '../pages/ProductDetail'
+import Bespoke from '../pages/Bespoke'
+import TrackOrder from '../pages/TrackOrder'
+import ClientPortal from '../pages/ClientPortal'
 import {
-  Collections,
-  ProductDetail,
   Atelier,
-  Bespoke,
   Archive,
   Editorial,
   Checkout,
   OrderConfirmation,
-  TrackOrder,
-  ClientPortal,
   Login,
   NotFound,
 } from '../pages/Placeholders'
