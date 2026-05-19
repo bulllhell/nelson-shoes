@@ -6,11 +6,12 @@ import ProductDetail from '../pages/ProductDetail'
 import Bespoke from '../pages/Bespoke'
 import TrackOrder from '../pages/TrackOrder'
 import ClientPortal from '../pages/ClientPortal'
+import Editorial from '../pages/Editorial'
+import ArticleSingle from '../pages/ArticleSingle'
+import Atelier from '../pages/Atelier'
+import Checkout from '../pages/Checkout'
 import {
-  Atelier,
   Archive,
-  Editorial,
-  Checkout,
   OrderConfirmation,
   Login,
   NotFound,
@@ -27,6 +28,7 @@ export default function AppRouter() {
         <Route path="/bespoke" element={<Bespoke />} />
         <Route path="/archive" element={<Archive />} />
         <Route path="/editorial" element={<Editorial />} />
+        <Route path="/editorial/:slug" element={<ArticleSingle />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/order-confirmation" element={<OrderConfirmation />} />
         <Route path="/track-order" element={<TrackOrder />} />
